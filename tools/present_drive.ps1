@@ -8,6 +8,7 @@
 #   powershell -File tools\present_drive.ps1 -Clicks "15:470,200" -Snap "40:work\present.png"
 #   (seconds after the window appears : game x,y; one string, since -File binds
 #   only the first value of an array parameter)
+# Warning: real/VM desktop only. On a hidden desktop (--headless) PrintWindow reads the physical screen.
 param([string]$Clicks = "", [string]$Snap = "", [int]$GameW = 640, [int]$GameH = 400)
 
 Add-Type -AssemblyName System.Drawing
